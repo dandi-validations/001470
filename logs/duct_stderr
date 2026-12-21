@@ -1,0 +1,123 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-21 20:33:17,627 [    INFO] Validating 88 files
+2026-12-21 20:33:30,356 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-21 20:33:30,378 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-21 20:33:30,496 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-21 20:33:30,764 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-21 20:33:30,816 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-21 20:33:30,817 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-21 20:33:30,838 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-21 20:33:30,884 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-21 20:33:32,269 [    INFO] [1/88] sourcedata/sub-M536/ses-2025+04+12/sub-M536_ses-2025-04-12_ecephys.nwb: 4 issues
+2026-12-21 20:33:32,330 [    INFO] [2/88] sourcedata/sub-M536/ses-2025+04+15/sub-M536_ses-2025-04-15_ecephys.nwb: 4 issues
+2026-12-21 20:33:32,587 [    INFO] [3/88] sourcedata/sub-M536/ses-2025+04+11/sub-M536_ses-2025-04-11_ecephys.nwb: 4 issues
+2026-12-21 20:33:32,628 [    INFO] [4/88] sourcedata/sub-M536/ses-2025+04+13/sub-M536_ses-2025-04-13_ecephys.nwb: 4 issues
+2026-12-21 20:33:32,716 [    INFO] [5/88] sourcedata/sub-M537/ses-2025+04+10/sub-M537_ses-2025-04-10_ecephys.nwb: 4 issues
+2026-12-21 20:33:32,965 [    INFO] [6/88] sourcedata/sub-M536/ses-2025+04+14/sub-M536_ses-2025-04-14_ecephys.nwb: 4 issues
+2026-12-21 20:33:33,041 [    INFO] [7/88] sourcedata/sub-M536/ses-2025+04+10/sub-M536_ses-2025-04-10_ecephys.nwb: 4 issues
+2026-12-21 20:33:33,045 [    INFO] [8/88] sourcedata/sub-M537/ses-2025+04+13/sub-M537_ses-2025-04-13_ecephys.nwb: 4 issues
+2026-12-21 20:33:37,556 [    INFO] [9/88] sourcedata/sub-M537/ses-2025+04+12/sub-M537_ses-2025-04-12_ecephys.nwb: 4 issues
+2026-12-21 20:33:38,440 [    INFO] [10/88] sourcedata/sub-M537/ses-2025+04+14/sub-M537_ses-2025-04-14_ecephys.nwb: 4 issues
+2026-12-21 20:33:38,470 [    INFO] [11/88] sourcedata/sub-M537/ses-2025+04+15/sub-M537_ses-2025-04-15_ecephys.nwb: 4 issues
+2026-12-21 20:33:38,690 [    INFO] [12/88] sourcedata/sub-M588/ses-2025+06+29/sub-M588_ses-2025-06-29_ecephys.nwb: 4 issues
+2026-12-21 20:33:38,939 [    INFO] [13/88] sourcedata/sub-M588/ses-2025+06+26/sub-M588_ses-2025-06-26_ecephys.nwb: 4 issues
+2026-12-21 20:33:39,076 [    INFO] [14/88] sourcedata/sub-M588/ses-2025+06+28/sub-M588_ses-2025-06-28_ecephys.nwb: 4 issues
+2026-12-21 20:33:39,326 [    INFO] [15/88] sourcedata/sub-M537/ses-2025+04+11/sub-M537_ses-2025-04-11_ecephys.nwb: 4 issues
+2026-12-21 20:33:39,778 [    INFO] [16/88] sourcedata/sub-M541/ses-2024+09+01/sub-M541_ses-2024-09-01_ecephys.nwb: 4 issues
+2026-12-21 20:33:43,571 [    INFO] [17/88] sourcedata/sub-M541/ses-2024+09+04/sub-M541_ses-2024-09-04_ecephys.nwb: 4 issues
+2026-12-21 20:33:44,493 [    INFO] [18/88] sourcedata/sub-M541/ses-2024+08+31/sub-M541_ses-2024-08-31_ecephys.nwb: 4 issues
+2026-12-21 20:33:44,745 [    INFO] [19/88] sourcedata/sub-M541/ses-2024+09+03/sub-M541_ses-2024-09-03_ecephys.nwb: 4 issues
+2026-12-21 20:33:44,810 [    INFO] [20/88] sourcedata/sub-M541/ses-2024+09+02/sub-M541_ses-2024-09-02_ecephys.nwb: 4 issues
+2026-12-21 20:33:45,339 [    INFO] [21/88] sourcedata/sub-M601/ses-2025+06+19/sub-M601_ses-2025-06-19_ecephys.nwb: 4 issues
+2026-12-21 20:33:45,533 [    INFO] [22/88] sourcedata/sub-M509/ses-2024+09+11/sub-M509_ses-2024-09-11_ecephys.nwb: 4 issues
+2026-12-21 20:33:45,967 [    INFO] [23/88] sourcedata/sub-M509/ses-2024+09+12/sub-M509_ses-2024-09-12_ecephys.nwb: 4 issues
+2026-12-21 20:33:46,373 [    INFO] [24/88] sourcedata/sub-M509/ses-2024+09+10/sub-M509_ses-2024-09-10_ecephys.nwb: 4 issues
+2026-12-21 20:33:49,300 [    INFO] [25/88] sourcedata/sub-M601/ses-2025+06+18/sub-M601_ses-2025-06-18_ecephys.nwb: 4 issues
+2026-12-21 20:33:50,214 [    INFO] [26/88] sourcedata/sub-M601/ses-2025+06+20/sub-M601_ses-2025-06-20_ecephys.nwb: 4 issues
+2026-12-21 20:33:51,214 [    INFO] [27/88] sourcedata/sub-M511/ses-2024+11+15/sub-M511_ses-2024-11-15_ecephys.nwb: 4 issues
+2026-12-21 20:33:51,235 [    INFO] [28/88] sourcedata/sub-M511/ses-2024+11+16/sub-M511_ses-2024-11-16_ecephys.nwb: 4 issues
+2026-12-21 20:33:51,412 [    INFO] [29/88] sourcedata/sub-M511/ses-2024+11+11/sub-M511_ses-2024-11-11_ecephys.nwb: 4 issues
+2026-12-21 20:33:52,016 [    INFO] [30/88] sourcedata/sub-M511/ses-2024+11+12/sub-M511_ses-2024-11-12_ecephys.nwb: 4 issues
+2026-12-21 20:33:52,121 [    INFO] [31/88] sourcedata/sub-M511/ses-2024+11+13/sub-M511_ses-2024-11-13_ecephys.nwb: 4 issues
+2026-12-21 20:33:52,634 [    INFO] [32/88] sourcedata/sub-M511/ses-2024+11+14/sub-M511_ses-2024-11-14_ecephys.nwb: 4 issues
+2026-12-21 20:33:54,529 [    INFO] [33/88] sourcedata/sub-M542/ses-2024+11+04/sub-M542_ses-2024-11-04_ecephys.nwb: 4 issues
+2026-12-21 20:33:55,675 [    INFO] [34/88] sourcedata/sub-M542/ses-2024+11+07/sub-M542_ses-2024-11-07_ecephys.nwb: 4 issues
+2026-12-21 20:33:56,310 [    INFO] [35/88] sourcedata/sub-M540/ses-2024+08+19/sub-M540_ses-2024-08-19_ecephys.nwb: 3 issues
+2026-12-21 20:33:56,877 [    INFO] [36/88] sourcedata/sub-M542/ses-2024+11+06/sub-M542_ses-2024-11-06_ecephys.nwb: 4 issues
+2026-12-21 20:33:57,254 [    INFO] [37/88] sourcedata/sub-M540/ses-2024+08+16/sub-M540_ses-2024-08-16_ecephys.nwb: 3 issues
+2026-12-21 20:33:57,438 [    INFO] [38/88] sourcedata/sub-M542/ses-2024+11+05/sub-M542_ses-2024-11-05_ecephys.nwb: 4 issues
+2026-12-21 20:33:57,494 [    INFO] [39/88] sourcedata/sub-M540/ses-2024+08+21/sub-M540_ses-2024-08-21_ecephys.nwb: 4 issues
+2026-12-21 20:33:58,582 [    INFO] [40/88] sourcedata/sub-M540/ses-2024+08+20/sub-M540_ses-2024-08-20_ecephys.nwb: 4 issues
+2026-12-21 20:34:00,726 [    INFO] [41/88] sourcedata/sub-M489/ses-2024+08+08/sub-M489_ses-2024-08-08_ecephys.nwb: 3 issues
+2026-12-21 20:34:00,733 [    INFO] [42/88] sourcedata/sub-M540/ses-2024+08+22/sub-M540_ses-2024-08-22_ecephys.nwb: 4 issues
+2026-12-21 20:34:01,228 [    INFO] [43/88] sourcedata/sub-M489/ses-2024+08+05/sub-M489_ses-2024-08-05_ecephys.nwb: 3 issues
+2026-12-21 20:34:12,379 [    INFO] [44/88] derivatives/sub-M536/ses-2025+04+13/sub-M536_ses-2025-04-13_ecephys.nwb: 4 issues
+2026-12-21 20:34:17,393 [    INFO] [45/88] derivatives/sub-M536/ses-2025+04+10/sub-M536_ses-2025-04-10_ecephys.nwb: 4 issues
+2026-12-21 20:34:19,882 [    INFO] [46/88] derivatives/sub-M536/ses-2025+04+12/sub-M536_ses-2025-04-12_ecephys.nwb: 4 issues
+2026-12-21 20:34:23,080 [    INFO] [47/88] derivatives/sub-M536/ses-2025+04+14/sub-M536_ses-2025-04-14_ecephys.nwb: 4 issues
+2026-12-21 20:34:23,570 [    INFO] [48/88] derivatives/sub-M536/ses-2025+04+15/sub-M536_ses-2025-04-15_ecephys.nwb: 4 issues
+2026-12-21 20:34:25,398 [    INFO] [49/88] derivatives/sub-M536/ses-2025+04+11/sub-M536_ses-2025-04-11_ecephys.nwb: 5 issues
+2026-12-21 20:34:26,068 [    INFO] [50/88] derivatives/sub-M537/ses-2025+04+10/sub-M537_ses-2025-04-10_ecephys.nwb: 4 issues
+2026-12-21 20:34:31,206 [    INFO] [51/88] derivatives/sub-M537/ses-2025+04+13/sub-M537_ses-2025-04-13_ecephys.nwb: 4 issues
+2026-12-21 20:34:36,524 [    INFO] [52/88] derivatives/sub-M588/ses-2025+06+26/sub-M588_ses-2025-06-26_ecephys.nwb: 4 issues
+2026-12-21 20:34:36,839 [    INFO] [53/88] derivatives/sub-M588/ses-2025+06+29/sub-M588_ses-2025-06-29_ecephys.nwb: 4 issues
+2026-12-21 20:34:38,295 [    INFO] [54/88] derivatives/sub-M537/ses-2025+04+12/sub-M537_ses-2025-04-12_ecephys.nwb: 4 issues
+2026-12-21 20:34:40,916 [    INFO] [55/88] derivatives/sub-M588/ses-2025+06+28/sub-M588_ses-2025-06-28_ecephys.nwb: 4 issues
+2026-12-21 20:34:41,024 [    INFO] [56/88] derivatives/sub-M537/ses-2025+04+14/sub-M537_ses-2025-04-14_ecephys.nwb: 4 issues
+2026-12-21 20:34:47,062 [    INFO] [57/88] derivatives/sub-M541/ses-2024+09+01/sub-M541_ses-2024-09-01_ecephys.nwb: 4 issues
+2026-12-21 20:34:47,215 [    INFO] [58/88] derivatives/sub-M537/ses-2025+04+15/sub-M537_ses-2025-04-15_ecephys.nwb: 4 issues
+2026-12-21 20:34:47,391 [    INFO] [59/88] derivatives/sub-M537/ses-2025+04+11/sub-M537_ses-2025-04-11_ecephys.nwb: 4 issues
+2026-12-21 20:34:47,826 [    INFO] [60/88] derivatives/sub-M541/ses-2024+09+04/sub-M541_ses-2024-09-04_ecephys.nwb: 5 issues
+2026-12-21 20:34:53,357 [    INFO] [61/88] derivatives/sub-M541/ses-2024+09+03/sub-M541_ses-2024-09-03_ecephys.nwb: 4 issues
+2026-12-21 20:34:59,888 [    INFO] [62/88] derivatives/sub-M509/ses-2024+09+12/sub-M509_ses-2024-09-12_ecephys.nwb: 5 issues
+2026-12-21 20:34:59,952 [    INFO] [63/88] derivatives/sub-M541/ses-2024+09+02/sub-M541_ses-2024-09-02_ecephys.nwb: 4 issues
+2026-12-21 20:35:00,444 [    INFO] [64/88] derivatives/sub-M601/ses-2025+06+21/sub-M601_ses-2025-06-21_ecephys.nwb: 4 issues
+2026-12-21 20:35:02,684 [    INFO] [65/88] derivatives/sub-M601/ses-2025+06+19/sub-M601_ses-2025-06-19_ecephys.nwb: 4 issues
+2026-12-21 20:35:03,112 [    INFO] [66/88] derivatives/sub-M541/ses-2024+08+31/sub-M541_ses-2024-08-31_ecephys.nwb: 5 issues
+2026-12-21 20:35:04,398 [    INFO] [67/88] derivatives/sub-M509/ses-2024+09+10/sub-M509_ses-2024-09-10_ecephys.nwb: 5 issues
+2026-12-21 20:35:07,026 [    INFO] [68/88] derivatives/sub-M601/ses-2025+06+18/sub-M601_ses-2025-06-18_ecephys.nwb: 4 issues
+2026-12-21 20:35:07,616 [    INFO] [69/88] derivatives/sub-M509/ses-2024+09+11/sub-M509_ses-2024-09-11_ecephys.nwb: 4 issues
+2026-12-21 20:35:11,958 [    INFO] [70/88] derivatives/sub-M511/ses-2024+11+15/sub-M511_ses-2024-11-15_ecephys.nwb: 4 issues
+2026-12-21 20:35:12,895 [    INFO] [71/88] derivatives/sub-M601/ses-2025+06+20/sub-M601_ses-2025-06-20_ecephys.nwb: 4 issues
+2026-12-21 20:35:20,549 [    INFO] [72/88] derivatives/sub-M511/ses-2024+11+13/sub-M511_ses-2024-11-13_ecephys.nwb: 4 issues
+2026-12-21 20:35:21,400 [    INFO] [73/88] derivatives/sub-M542/ses-2024+11+06/sub-M542_ses-2024-11-06_ecephys.nwb: 5 issues
+2026-12-21 20:35:21,594 [    INFO] [74/88] derivatives/sub-M511/ses-2024+11+16/sub-M511_ses-2024-11-16_ecephys.nwb: 4 issues
+2026-12-21 20:35:21,631 [    INFO] [75/88] derivatives/sub-M511/ses-2024+11+11/sub-M511_ses-2024-11-11_ecephys.nwb: 4 issues
+2026-12-21 20:35:22,441 [    INFO] [76/88] derivatives/sub-M542/ses-2024+11+07/sub-M542_ses-2024-11-07_ecephys.nwb: 4 issues
+2026-12-21 20:35:22,700 [    INFO] [77/88] derivatives/sub-M511/ses-2024+11+14/sub-M511_ses-2024-11-14_ecephys.nwb: 4 issues
+2026-12-21 20:35:25,358 [    INFO] [78/88] derivatives/sub-M542/ses-2024+11+04/sub-M542_ses-2024-11-04_ecephys.nwb: 4 issues
+2026-12-21 20:35:26,944 [    INFO] [79/88] derivatives/sub-M511/ses-2024+11+12/sub-M511_ses-2024-11-12_ecephys.nwb: 4 issues
+2026-12-21 20:35:29,011 [    INFO] [80/88] derivatives/sub-M540/ses-2024+08+16/sub-M540_ses-2024-08-16_ecephys.nwb: 5 issues
+2026-12-21 20:35:30,522 [    INFO] [81/88] derivatives/sub-M542/ses-2024+11+05/sub-M542_ses-2024-11-05_ecephys.nwb: 4 issues
+2026-12-21 20:35:31,924 [    INFO] [82/88] derivatives/sub-M540/ses-2024+08+19/sub-M540_ses-2024-08-19_ecephys.nwb: 5 issues
+2026-12-21 20:35:32,702 [    INFO] [83/88] derivatives/sub-M540/ses-2024+08+21/sub-M540_ses-2024-08-21_ecephys.nwb: 4 issues
+2026-12-21 20:35:35,320 [    INFO] [84/88] sourcedata/sub-M541/ses-2024+08+31/ecephys/sub-M541_ses-2024+08+31_ecephys.nwb: 4 issues
+2026-12-21 20:35:36,105 [    INFO] [85/88] derivatives/sub-M489/ses-2024+08+08/sub-M489_ses-2024-08-08_ecephys.nwb: 5 issues
+2026-12-21 20:35:36,975 [    INFO] [86/88] derivatives/sub-M489/ses-2024+08+05/sub-M489_ses-2024-08-05_ecephys.nwb: 4 issues
+2026-12-21 20:35:37,768 [    INFO] [87/88] derivatives/sub-M540/ses-2024+08+22/sub-M540_ses-2024-08-22_ecephys.nwb: 4 issues
+2026-12-21 20:35:41,460 [    INFO] [88/88] derivatives/sub-M540/ses-2024+08+20/sub-M540_ses-2024-08-20_ecephys.nwb: 5 issues
+2026-12-21 20:35:42,883 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 446
+By severity:
+  ERROR: 230
+  WARNING: 128
+  INFO: 88
+By validator:
+  nwbinspector: 226
+  dandi: 176
+  pynwb: 44
+By standard:
+  N/A: 226
+  DANDI-LAYOUT: 176
+  NWB: 44
+2026-12-21 20:35:42,883 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.21-20.33.15Z-3780.log
+2026-12-21 20:35:43,594 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.21-20.35.43Z-24516.log
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
